@@ -1,0 +1,14 @@
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\bin\Debug\net8.0\Calculator.exe
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\bin\Debug\net8.0\Calculator.deps.json
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\bin\Debug\net8.0\Calculator.runtimeconfig.json
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\bin\Debug\net8.0\Calculator.dll
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\bin\Debug\net8.0\Calculator.pdb
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\obj\Debug\net8.0\Calculator.GeneratedMSBuildEditorConfig.editorconfig
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\obj\Debug\net8.0\Calculator.AssemblyInfoInputs.cache
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\obj\Debug\net8.0\Calculator.AssemblyInfo.cs
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\obj\Debug\net8.0\Calculator.csproj.CoreCompileInputs.cache
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\obj\Debug\net8.0\Calculator.dll
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\obj\Debug\net8.0\refint\Calculator.dll
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\obj\Debug\net8.0\Calculator.pdb
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\obj\Debug\net8.0\Calculator.genruntimeconfig.cache
+E:\B.I.T\Digital Numeracy\Gideons Assesment\Calculator\Calculator\obj\Debug\net8.0\ref\Calculator.dll
